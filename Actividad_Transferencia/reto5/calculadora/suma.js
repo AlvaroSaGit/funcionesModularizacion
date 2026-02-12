@@ -1,6 +1,6 @@
 import validar from "./validar.js";
 
-export function suma(a,b){
+export const suma= (a,b) =>{
     if(!validar(a)){
         throw new Error("Tiene que ser numero");
     }
